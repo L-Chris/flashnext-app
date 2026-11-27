@@ -1,0 +1,594 @@
+[
+  {
+    "id": 16933,
+    "front": "entail",
+    "back": "/enˈteɪl/\nvt. 使成为必需, 需要, 使承担, 遗传给\nn. 限定继承",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "entail",
+      "reading": "",
+      "pos": "vt.",
+      "phonetic": "enˈteɪl",
+      "translation": "vt. 使成为必需, 需要, 使承担, 遗传给\nn. 限定继承",
+      "pronunciations": [
+        {
+          "displayIpa": "enˈteɪl",
+          "accent": "UK",
+          "pos": "verb",
+          "status": "accepted",
+          "usage": "词源 1 · To imply, require, or invoke.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "ɪnˈteɪl",
+          "accent": "UK",
+          "pos": "verb",
+          "status": "accepted",
+          "usage": "词源 1 · To imply, require, or invoke.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "ənˈteɪl",
+          "accent": "UK",
+          "pos": "verb",
+          "status": "accepted",
+          "usage": "词源 1 · To imply, require, or invoke.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "enˈteɪl",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "词源 2 · That which is entailed.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "ɪnˈteɪl",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "词源 2 · That which is entailed.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "ənˈteɪl",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "词源 2 · That which is entailed.",
+          "source": "kaikki"
+        }
+      ]
+    }
+  },
+  {
+    "id": 32335,
+    "front": "laureate",
+    "back": "/ˈlɒriət/\na. 戴桂冠的, 用月桂树枝编织成的, 荣誉的\nn. 桂冠诗人\nvt. 使戴桂冠",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "laureate",
+      "reading": "",
+      "pos": "a.",
+      "phonetic": "ˈlɒriət",
+      "translation": "a. 戴桂冠的, 用月桂树枝编织成的, 荣誉的\nn. 桂冠诗人\nvt. 使戴桂冠",
+      "pronunciations": [
+        {
+          "displayIpa": "ˈlɒriət",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        },
+        {
+          "displayIpa": "ˈlɒriət",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "形容词读法",
+          "source": "reviewed-study-20261021"
+        },
+        {
+          "displayIpa": "ˈlɔːriət",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "形容词读法",
+          "source": "reviewed-study-20261021"
+        }
+      ]
+    }
+  },
+  {
+    "id": 20062,
+    "front": "analogous",
+    "back": "/əˈnælədʒəs/\na. 类似的, 相似的",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "analogous",
+      "reading": "",
+      "pos": "a.",
+      "phonetic": "əˈnælədʒəs",
+      "translation": "a. 类似的, 相似的",
+      "pronunciations": [
+        {
+          "displayIpa": "əˈnæləɡəs",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "词源 1 · Having analogy, the status of an analogue; corresponding to something else; bearing some resemblance or similar proportion (often followed by \"to\".)",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "əˈnælədʒəs",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "词源 1 · Having analogy, the status of an analogue; corresponding to something else; bearing some resemblance or similar proportion (often followed by \"to\".)",
+          "source": "kaikki"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1123,
+    "front": "supposed",
+    "back": "/spəʊst/\na. 想象上的, 假定的, 被信以为真的",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "supposed",
+      "reading": "",
+      "pos": "a.",
+      "phonetic": "spəʊst",
+      "translation": "a. 想象上的, 假定的, 被信以为真的",
+      "pronunciations": [
+        {
+          "displayIpa": "səˈpəʊzɪd",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "词源 1 · Alleged; assumed.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "səˈpəʊst",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "词源 1 · Alleged; assumed.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "spəʊst",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "词源 1 · Alleged; assumed.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "səˈpəʊzɪd",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "词源 1 · Only used in supposed to",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "səˈpəʊst",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "词源 1 · Only used in supposed to",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "spəʊst",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "词源 1 · Only used in supposed to",
+          "source": "kaikki"
+        }
+      ]
+    }
+  },
+  {
+    "id": 32359,
+    "front": "gourd",
+    "back": "/ɡʊəd/\nn. 葫芦",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "gourd",
+      "reading": "",
+      "pos": "n.",
+      "phonetic": "ɡʊəd",
+      "translation": "n. 葫芦",
+      "pronunciations": [
+        {
+          "displayIpa": "ɡʊəd",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        },
+        {
+          "displayIpa": "ɡɔːd",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        }
+      ]
+    }
+  },
+  {
+    "id": 32363,
+    "front": "lichen",
+    "back": "/ˈlaɪkən/\nn. 青苔, 地衣, 苔藓病",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "lichen",
+      "reading": "",
+      "pos": "n.",
+      "phonetic": "ˈlaɪkən",
+      "translation": "n. 青苔, 地衣, 苔藓病",
+      "pronunciations": [
+        {
+          "displayIpa": "ˈlaɪkən",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        },
+        {
+          "displayIpa": "ˈlɪtʃən",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        }
+      ]
+    }
+  },
+  {
+    "id": 31406,
+    "front": "etiquette",
+    "back": "/ˈetɪkət/\nn. 礼仪, 礼节, 成规",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "etiquette",
+      "reading": "",
+      "pos": "n.",
+      "phonetic": "ˈetɪkət",
+      "translation": "n. 礼仪, 礼节, 成规",
+      "pronunciations": [
+        {
+          "displayIpa": "ˈetɪkət",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        },
+        {
+          "displayIpa": "ˈetɪket",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        }
+      ]
+    }
+  },
+  {
+    "id": 32433,
+    "front": "subdivide",
+    "back": "/ˌsʌbdɪˈvaɪd/\nvt.vi. (把...)再分, (把...)细分",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "subdivide",
+      "reading": "",
+      "pos": "vt.vi.",
+      "phonetic": "ˌsʌbdɪˈvaɪd",
+      "translation": "vt.vi. (把...)再分, (把...)细分",
+      "pronunciations": [
+        {
+          "displayIpa": "ˈsʌbdɪvaɪd",
+          "accent": "UK",
+          "pos": "verb",
+          "status": "accepted",
+          "usage": "动词读法",
+          "source": "reviewed-study-20261021"
+        },
+        {
+          "displayIpa": "ˌsʌbdɪˈvaɪd",
+          "accent": "UK",
+          "pos": "verb",
+          "status": "accepted",
+          "usage": "标准英音动词读法",
+          "source": "reviewed-study-20261021"
+        }
+      ]
+    }
+  },
+  {
+    "id": 31932,
+    "front": "homage",
+    "back": "/ˈhɒmɪdʒ/\nn. 尊崇, 尊敬, 效忠",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "homage",
+      "reading": "",
+      "pos": "n.",
+      "phonetic": "ˈhɒmɪdʒ",
+      "translation": "n. 尊崇, 尊敬, 效忠",
+      "pronunciations": [
+        {
+          "displayIpa": "ˈhɒmɪdʒ",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        },
+        {
+          "displayIpa": "ɒˈmɑːʒ",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        }
+      ]
+    }
+  },
+  {
+    "id": 20707,
+    "front": "debris",
+    "back": "/ˈdebri/\nn. 碎片, 残骸",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "debris",
+      "reading": "",
+      "pos": "n.",
+      "phonetic": "ˈdebri",
+      "translation": "n. 碎片, 残骸",
+      "pronunciations": [
+        {
+          "displayIpa": "ˈdebri",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "词源 1 · Rubble, wreckage, scattered remains of something destroyed.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "ˈdeɪbri",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "词源 1 · Rubble, wreckage, scattered remains of something destroyed.",
+          "source": "kaikki"
+        }
+      ]
+    }
+  },
+  {
+    "id": 32610,
+    "front": "delirium",
+    "back": "/dɪˈlɪriəm/\nn. 精神错乱, 说谵语状态, 狂热\n[医] 谵妄, 发狂, 妄想",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "delirium",
+      "reading": "",
+      "pos": "n.",
+      "phonetic": "dɪˈlɪriəm",
+      "translation": "n. 精神错乱, 说谵语状态, 狂热\n[医] 谵妄, 发狂, 妄想",
+      "pronunciations": [
+        {
+          "displayIpa": "dɪˈlɪriəm",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        },
+        {
+          "displayIpa": "dɪˈlɪəriəm",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        }
+      ]
+    }
+  },
+  {
+    "id": 18732,
+    "front": "bulletin",
+    "back": "/ˈbʊlətɪn/\nn. 公告, 布告, 公报",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "bulletin",
+      "reading": "",
+      "pos": "n.",
+      "phonetic": "ˈbʊlətɪn",
+      "translation": "n. 公告, 布告, 公报",
+      "pronunciations": [
+        {
+          "displayIpa": "ˈbʊlɪtɪn",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "词源 1 · A short report, especially one released through official channels to be immediately broadcast or publicized.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "ˈbʊlətɪn",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "词源 1 · A short report, especially one released through official channels to be immediately broadcast or publicized.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "ˈbʊlɪtɪn",
+          "accent": "UK",
+          "pos": "verb",
+          "status": "accepted",
+          "usage": "词源 1 · To announce (something) by means of such a report or publication.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "ˈbʊlətɪn",
+          "accent": "UK",
+          "pos": "verb",
+          "status": "accepted",
+          "usage": "词源 1 · To announce (something) by means of such a report or publication.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "ˈbʊlɪtɪn",
+          "accent": "UK",
+          "pos": "intj",
+          "status": "accepted",
+          "usage": "词源 1 · Introduces a fact (presumed to be obvious) of which the person addressed is ostensibly not aware.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "ˈbʊlətɪn",
+          "accent": "UK",
+          "pos": "intj",
+          "status": "accepted",
+          "usage": "词源 1 · Introduces a fact (presumed to be obvious) of which the person addressed is ostensibly not aware.",
+          "source": "kaikki"
+        }
+      ]
+    }
+  },
+  {
+    "id": 32582,
+    "front": "Paleolithic",
+    "back": "/ˌpæliəˈlɪθɪk/\na. 旧石器时代的",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "Paleolithic",
+      "reading": "",
+      "pos": "a.",
+      "phonetic": "ˌpæliəˈlɪθɪk",
+      "translation": "a. 旧石器时代的",
+      "pronunciations": [
+        {
+          "displayIpa": "ˌpæliəˈlɪθɪk",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "形容词读法",
+          "source": "reviewed-study-20261021"
+        },
+        {
+          "displayIpa": "ˌpeɪliəˈlɪθɪk",
+          "accent": "UK",
+          "pos": "adj",
+          "status": "accepted",
+          "usage": "形容词读法",
+          "source": "reviewed-study-20261021"
+        }
+      ]
+    }
+  },
+  {
+    "id": 32116,
+    "front": "crescent",
+    "back": "/ˈkresnt/\nn. 新月, 新月形(物)\na. 新月形的, 逐渐增加的",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "crescent",
+      "reading": "",
+      "pos": "n.",
+      "phonetic": "ˈkresnt",
+      "translation": "n. 新月, 新月形(物)\na. 新月形的, 逐渐增加的",
+      "pronunciations": [
+        {
+          "displayIpa": "ˈkresnt",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        },
+        {
+          "displayIpa": "ˈkreznt",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "名词读法",
+          "source": "reviewed-study-20261021"
+        }
+      ]
+    }
+  },
+  {
+    "id": 20371,
+    "front": "wrath",
+    "back": "/rɑːθ/\nn. 愤怒, 激怒, 愤怒的举动, (自然现象等)严酷",
+    "contentFormat": "plain",
+    "word": {
+      "language": "en",
+      "headword": "wrath",
+      "reading": "",
+      "pos": "n.",
+      "phonetic": "rɑːθ",
+      "translation": "n. 愤怒, 激怒, 愤怒的举动, (自然现象等)严酷",
+      "pronunciations": [
+        {
+          "displayIpa": "rɒθ",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "词源 1 · Great anger; (countable) an instance of this.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "rɔːθ",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "词源 1 · Great anger; (countable) an instance of this.",
+          "source": "kaikki"
+        },
+        {
+          "displayIpa": "rɑːθ",
+          "accent": "UK",
+          "pos": "noun",
+          "status": "accepted",
+          "usage": "词源 1 · Great anger; (countable) an instance of this.",
+          "source": "kaikki"
+        }
+      ]
+    }
+  }
+]

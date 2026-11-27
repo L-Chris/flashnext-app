@@ -193,17 +193,18 @@ class MainActivity : ComponentActivity() {
                 } else {
                     val lines = normalizeDictionary(card.back).lines()
                     val initial = lines.firstOrNull()?.takeIf { it.matches(Regex("^/[^\\n]+/$")) }
-                    val pronunciations = presentPronunciations(word.pronunciations, initial ?: word.phonetic)
+                    val pronunciations = presentPronunciations(word.pronunciations, initial ?: word.phonetic, word.translation)
                     if(pronunciations.groups.isEmpty()) {
                         val fallback = phonetic(initial ?: word.phonetic)
                         if(fallback.isNotBlank()) Text(fallback, style=MaterialTheme.typography.titleMedium)
                     } else pronunciations.groups.forEach { group ->
                         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                            Text(listOf(group.accentLabel, group.ipas.joinToString(" 或 ")).filter { it.isNotEmpty() }.joinToString(" "), style=MaterialTheme.typography.titleMedium)
+                            Text(listOf(group.accentLabel, group.ipas.joinToString(" 或 "), group.posHints.joinToString("／")).filter { it.isNotEmpty() }.joinToString(" "), style=MaterialTheme.typography.titleMedium)
                             if(pronunciations.showLabels && group.labels.isNotEmpty()) Text(group.labels.joinToString("；"), style=MaterialTheme.typography.bodyMedium)
                         }
                     }
-                    if(!notesCoverMeanings(normalizeDictionary(word.translation), word.pronunciations)) Text(normalizeDictionary(word.translation), style=MaterialTheme.typography.bodyLarge)
+                    val remaining = remainingMeanings(word.translation, pronunciations)
+                    if(remaining.isNotBlank()) Text(remaining, style=MaterialTheme.typography.bodyLarge)
                 }
                 word.senses.forEach { sense ->
                     val details = runCatching { JSONArray(sense.details).objects().take(2) }.getOrDefault(emptyList())

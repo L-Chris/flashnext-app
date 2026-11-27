@@ -64,7 +64,7 @@ class ContractsTest {
         assertEquals(2,groups.groups.first().labels.size)
         assertEquals(4,groups.groups.size); assertEquals("英",groups.groups.first().accentLabel)
         val alternatives=presentPronunciations(listOf(p("a","noun","名词读法"),p("b","noun","名词读法")),"a")
-        assertEquals(listOf("/a/","/b/"),alternatives.groups.single().ipas); assertEquals(listOf("n."),alternatives.groups.single().labels)
+        assertEquals(listOf("/a/","/b/"),alternatives.groups.single().ipas); assertTrue(alternatives.groups.single().labels.isEmpty()); assertFalse(alternatives.showLabels)
         assertEquals("[r]",phonetic(" [r] ")); assertEquals("/a.b/",phonetic("a.b"))
     }
     @Test fun `custom and Japanese backs retain original content and dictionary newlines normalize`() {

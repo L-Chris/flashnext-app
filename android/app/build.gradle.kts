@@ -11,7 +11,8 @@ val signing = Properties().apply { if (signingFile.exists()) signingFile.inputSt
 
 android {
     namespace = "com.rethinkos.flashnext_app"
-    compileSdk = 36
+    compileSdk = 37
+    buildToolsVersion = "36.0.0"
     defaultConfig {
         applicationId = "com.rethinkos.flashnext_app"
         minSdk = 24

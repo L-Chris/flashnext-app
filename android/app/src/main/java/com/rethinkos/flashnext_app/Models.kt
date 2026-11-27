@@ -14,13 +14,13 @@ data class Deck(val id: Int, val name: String, val description: String = "", val
 }
 data class Media(val id: String, val side: String, val position: Int, val url: String,
     val bytes: Long = 0, val sha256: String? = null)
-data class Pronunciation(val ipa: String, val accent: String, val pos: String, val status: String, val usage: String)
+data class Pronunciation(val ipa: String, val accent: String, val pos: String, val status: String, val usage: String, val source: String = "")
 data class Sense(val examples: String, val details: String, val zh: String)
 data class Word(val language: String, val reading: String, val pos: String, val phonetic: String,
     val translation: String, val pronunciations: List<Pronunciation>, val senses: List<Sense>) {
     companion object { fun parse(j: JSONObject) = Word(j.text("language", "en"), j.text("reading"), j.text("pos"),
         j.text("phonetic"), j.text("translation"), j.rows("pronunciations").map {
-            Pronunciation(it.text("displayIpa"), it.text("accent"), it.text("pos"), it.text("status"), it.text("usage"))
+            Pronunciation(it.text("displayIpa"), it.text("accent"), it.text("pos"), it.text("status"), it.text("usage"), it.text("source"))
         }, j.rows("senses").take(3).map { Sense(it.text("examples", "[]"), it.text("exampleDetails", "[]"), it.text("zh", "[]")) }) }
 }
 data class Presentation(val autoplay: Boolean = false, val revealMs: Int? = null, val version: Int = 0)
@@ -72,36 +72,4 @@ fun generatedBack(card: StudyCard): Boolean {
 fun phonetic(value: String): String {
     val s = value.trim(); if (s.isEmpty()) return ""
     return if (s.startsWith('[') && s.endsWith(']')) s else "/${s.trim('/')}/"
-}
-private val posLabels = mapOf("noun" to "n.", "verb" to "v.", "adj" to "adj.", "adv" to "adv.", "prep" to "prep.", "pron" to "pron.", "intj" to "int.", "conj" to "conj.", "det" to "det.", "num" to "数词", "name" to "专名", "particle" to "小品词", "phrase" to "短语", "postp" to "后置词", "prep_phrase" to "介词短语")
-private val etymology = Regex("^词源 .*? · ")
-private val genericUsage = Regex("^(?:名词|动词|形容词|副词|介词|代词|感叹词|连词|限定词|数词|专名)读法$")
-data class PronunciationGroup(val accent: String, val ipas: List<String>, val labels: List<String>) {
-    val accentLabel get() = when(accent.uppercase()) { "UK" -> "英"; "US" -> "美"; else -> accent }
-}
-data class Pronunciations(val groups: List<PronunciationGroup>, val showLabels: Boolean)
-fun presentPronunciations(items: List<Pronunciation>, fallback: String): Pronunciations {
-    val sounds = linkedMapOf<Pair<String, String>, MutableSet<String>>()
-    items.filter { it.status == "accepted" && it.ipa.isNotBlank() }.forEach {
-        val usage = it.usage.replace(etymology, "").trim()
-        val label = listOf(posLabels[it.pos] ?: it.pos, if (genericUsage.matches(usage)) "" else usage).filter { s -> s.isNotEmpty() }.joinToString(" ")
-        sounds.getOrPut(it.accent to phonetic(it.ipa)) { linkedSetOf() }.add(label)
-    }
-    val groups = linkedMapOf<Pair<String, List<String>>, MutableList<String>>()
-    sounds.entries.sortedBy { if (it.key.second == phonetic(fallback)) 0 else 1 }.forEach { (sound, labels) ->
-        groups.getOrPut(sound.first to labels.filter { it.isNotEmpty() }.sorted()) { mutableListOf() }.add(sound.second)
-    }
-    return Pronunciations(groups.map { (k, v) -> PronunciationGroup(k.first, v, k.second) }, sounds.size > 1)
-}
-fun notesCoverMeanings(meanings: String, items: List<Pronunciation>): Boolean {
-    val accepted = items.filter { it.status == "accepted" && it.ipa.isNotBlank() }
-    if (accepted.map { it.accent to phonetic(it.ipa) }.distinct().size < 2 || meanings.isBlank()) return false
-    val positions = mapOf("n" to "noun", "v" to "verb", "adj" to "adj", "adv" to "adv", "prep" to "prep", "pron" to "pron", "conj" to "conj", "det" to "det", "int" to "intj", "num" to "num")
-    fun terms(s: String) = s.split(Regex("[,，、;；]")).map { it.replace(Regex("\\s+"), "") }.filter { it.isNotEmpty() }
-    val covered = accepted.groupBy { it.pos }.mapValues { (_, values) -> values.flatMap { terms(it.usage.replace(etymology, "").replace(Regex("^.*[：:]"), "")) }.filter { it.contains(Regex("[\\p{IsHan}]")) }.toSet() }
-    return meanings.lines().filter { it.isNotBlank() }.all { line ->
-        val m = Regex("^([a-z]+)\\.\\s*(.+)$").matchEntire(line.trim()) ?: return@all false
-        val glosses = terms(m.groupValues[2]); val pos = positions[m.groupValues[1]]
-        pos != null && glosses.isNotEmpty() && glosses.all { covered[pos]?.contains(it) == true }
-    }
 }
